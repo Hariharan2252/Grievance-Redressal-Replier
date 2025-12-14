@@ -1,0 +1,2 @@
+def get_prompt(label: str, tone: str, department: str, grievance_text: str) -> str:
+    return f"Respond as a {tone} representative from the {department} department to the grievance: \"{grievance_text}\""

@@ -1,0 +1,29 @@
+.App {
+  text-align: center;
+  padding: 2rem;
+  font-family: Arial;
+}
+
+textarea {
+  width: 80%;
+  margin: 1rem 0;
+  font-size: 1rem;
+}
+
+select {
+  margin: 0 0.5rem;
+  padding: 0.3rem;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  margin-top: 1rem;
+  font-size: 1rem;
+}
+
+.response-box {
+  margin-top: 2rem;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  background-color: #f8f8f8;
+}

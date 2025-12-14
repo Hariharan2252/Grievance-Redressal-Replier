@@ -1,0 +1,20 @@
+fastapi
+uvicorn
+tensorflow
+transformers
+numpy
+pydantic
+
+fastapi==0.110.0
+uvicorn==0.29.0
+
+numpy==1.26.4
+pandas==2.2.2
+
+tensorflow==2.15.0
+keras==2.15.0
+
+scikit-learn==1.4.2
+
+# If you use pickle files, these are built-ins, but include for clarity
+joblib==1.4.0
